@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--green:#176b45;--deep:#104b34;--mint:#eaf5ed;--ink:#183328}
+*{box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:#f5f8f5;color:var(--ink)}
+h1,h2,h3,.navbar-brand{font-family:'Manrope',sans-serif}
+.navbar{background:var(--deep)}
+.hero{background:linear-gradient(120deg,#104b34,#24794e);color:#fff;overflow:hidden}
+.hero p{max-width:620px;color:#e1f0e5}
+.eyebrow,.section-tag{font-size:.75rem;font-weight:700;letter-spacing:.13em;color:#a9dfb8}
+.section-tag{color:var(--green)}
+.hero-art{font-size:clamp(8rem,20vw,13rem);filter:drop-shadow(0 15px 18px #073b2855)}
+.panel,.side-panel{background:#fff;border:1px solid #e4ece5;border-radius:18px;padding:clamp(1.2rem,3vw,2rem);box-shadow:0 8px 30px #18332808}
+.side-panel{padding:1.5rem}
+.form-label{font-weight:600;font-size:.9rem}
+.form-control{padding:.78rem .9rem;border-color:#d9e5dc}
+.form-control:focus{border-color:#55a778;box-shadow:0 0 0 .2rem #55a77822}
+.btn-success{background:var(--green);border-color:var(--green)}
+.btn-success:hover{background:var(--deep);border-color:var(--deep)}
+.steps{list-style:none;padding:0;margin:1.2rem 0 0}
+.steps li{padding:0 0 1.2rem 1.6rem;border-left:2px solid #d5eadb;position:relative}
+.steps li:before{content:'';position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:#399466}
+.steps li:last-child{border:0}
+.steps strong,.steps span{display:block}
+.steps span{font-size:.86rem;color:#718078;margin-top:.2rem}
+.result-box{padding:1.2rem;border-radius:14px;background:var(--mint);border:1px solid #cce6d3}
+.crop-result{font-family:'Manrope',sans-serif;font-size:2rem;font-weight:800;color:var(--deep);text-transform:capitalize}
+.disclaimer{font-size:.83rem;color:#6e7c73}
+footer{background:#eaf1eb;color:#627167;font-size:.9rem}
+table thead th{font-size:.8rem;color:#607167;white-space:nowrap}
+@media(max-width:576px){.navbar-text{font-size:.75rem}.hero .lead{font-size:1rem}}

@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+panda/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Generated model artifacts (keep README)
+artifacts/*.joblib
+artifacts/model_metrics.json
+artifacts/confusion_matrix.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
